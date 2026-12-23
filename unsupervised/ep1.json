@@ -1,0 +1,69 @@
+{
+ "id": "ep1",
+ "seed": 2,
+ "label": "EPISODE 1",
+ "lines": [
+  {
+   "run": "g1",
+   "head": "ATTEMPT 1",
+   "say": "This AI has never seen a road. Nobody taught it how to drive.",
+   "cam": 1.9,
+   "speed": 0.55
+  },
+  {
+   "run": "g1",
+   "head": "ATTEMPT 1",
+   "say": "One hundred cars. One rule. Get further than last time.",
+   "cam": 1.5,
+   "speed": 0.55
+  },
+  {
+   "run": "g1",
+   "head": "ATTEMPT 1",
+   "say": "Attempt one. Not a single car makes it.",
+   "cam": 1.3,
+   "speed": 0.55
+  },
+  {
+   "run": "g2",
+   "head": "ATTEMPT 2",
+   "say": "Attempt two. One car gets all the way around.",
+   "cam": 1,
+   "until": "finish"
+  },
+  {
+   "run": "g40",
+   "head": "ATTEMPT 40",
+   "say": "Attempt forty. The whole lap, in under ten seconds.",
+   "cam": 1,
+   "until": "finish"
+  },
+  {
+   "run": "test",
+   "head": "NEW ROAD",
+   "say": "So I gave it a road it had never seen.",
+   "cam": 1.25,
+   "until": "end",
+   "hold": 1.7
+  },
+  {
+   "run": "test",
+   "head": "NEW ROAD",
+   "say": "Not one car made it.",
+   "cam": 2
+  },
+  {
+   "run": "test",
+   "head": "0 OF 100",
+   "say": "It never learned to drive. It memorized the road.",
+   "cam": 1.6
+  },
+  {
+   "run": "g1",
+   "head": "EPISODE 2",
+   "say": "Next, I train it on ten roads at once. Will it work?",
+   "cam": 1.9,
+   "speed": 0.55
+  }
+ ]
+}
